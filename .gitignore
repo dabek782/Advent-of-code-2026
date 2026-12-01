@@ -1,0 +1,4 @@
+*.txt
+AGENT*
+env
+.ruff_cache
